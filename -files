@@ -1,0 +1,33 @@
+[33mcommit aec823e6f19f5a7ff05979fd9f16a6f1928ea057[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: asuroviakter512-netizen <asuroviakter512@gmail.com>
+Date:   Thu Sep 24 01:13:46 2026 +0600
+
+    Add all project files
+
+ .gitignore                           |   24 [32m+[m
+ eslint.config.js                     |   22 [32m+[m
+ help/B14-A05-DevStack                |    1 [32m+[m
+ index.html                           |   13 [32m+[m
+ package-lock.json                    | 3334 [32m++++++++++++++++++++++++++++++++++[m
+ package.json                         |   32 [32m+[m
+ public/favicon.svg                   |    1 [32m+[m
+ public/icons.svg                     |   24 [32m+[m
+ public/technology.json               |   55 [32m+[m
+ src/App.tsx                          |   17 [32m+[m
+ src/assets/DevStack.fig              |  Bin [31m0[m -> [32m3966150[m bytes
+ src/assets/DevStack.penpot           |  Bin [31m0[m -> [32m1762806[m bytes
+ src/assets/banner-stack.png          |  Bin [31m0[m -> [32m261385[m bytes
+ src/assets/logo-text.png             |  Bin [31m0[m -> [32m4452[m bytes
+ src/components/Navber.tsx            |   33 [32m+[m
+ src/components/Technologycard.tsx    |   46 [32m+[m
+ src/components/Technologysection.tsx |  114 [32m++[m
+ src/components/banner.tsx            |   49 [32m+[m
+ src/components/footer.tsx            |   64 [32m+[m
+ src/components/stacksidebar.tsx      |   56 [32m+[m
+ src/index.css                        |    1 [32m+[m
+ src/main.tsx                         |   10 [32m+[m
+ tsconfig.app.json                    |   26 [32m+[m
+ tsconfig.json                        |    7 [32m+[m
+ tsconfig.node.json                   |   23 [32m+[m
+ vite.config.ts                       |    8 [32m+[m
+ 26 files changed, 3960 insertions(+)
